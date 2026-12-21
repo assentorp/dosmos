@@ -1,5 +1,7 @@
 # Dosmos
 
+-- This project is not maintained anymore --
+
 ![icon](https://github.com/user-attachments/assets/b57c4c81-f109-427f-b6e7-454dea817203)
 
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
